@@ -1,0 +1,17 @@
+{%- comment -%} Citas en Gran Canaria: sección con los municipios y ventana para pedir la cita por WhatsApp (assets/cita.js).
+Cualquier enlace con data-cita abre la ventana; con data-municipio, ya con ese municipio elegido. {%- endcomment -%}
+{%- assign _mun = "Agaete,Agüimes,Artenara,Arucas,Firgas,Gáldar,Ingenio,La Aldea de San Nicolás,Las Palmas de Gran Canaria,Mogán,Moya,San Bartolomé de Tirajana,Santa Brígida,Santa Lucía de Tirajana,Santa María de Guía,Tejeda,Telde,Teror,Valleseco,Valsequillo,Vega de San Mateo" | split: "," -%}
+<section class="alt" id="cita"><div class="wrap">
+  <div class="section-head">
+    <span class="eyebrow-dark">Atención en persona</span>
+    <h2>Te atendemos en persona, en tu municipio</h2>
+    <p>No tenemos oficina en la isla, así que vamos nosotros. Elige dónde te viene bien, dinos qué quieres asegurar y acordamos el día por WhatsApp. Si lo prefieres, también por videollamada o teléfono.</p>
+  </div>
+  <ul class="cita-mun">{% for m in _mun %}
+    <li><a href="https://wa.me/34667420381" data-cita data-municipio="{{ m }}" data-sin-medir>{{ m }}</a></li>{% endfor %}
+  </ul>
+  <div class="btn-par" style="margin-top:24px">
+    <a class="btn btn-primary" href="https://wa.me/34667420381" data-cita data-sin-medir>{{ i_wa }}Pedir cita</a>
+    <a class="btn btn-ghost" href="#presupuesto">Prefiero un presupuesto por escrito {{ i_flecha }}</a>
+  </div>
+</div></section>

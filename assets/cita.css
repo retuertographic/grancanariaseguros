@@ -1,0 +1,42 @@
+/* Citas en Gran Canaria (sección de municipios y ventana) */
+.cita-mun{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(215px,1fr))}
+.cita-mun a{display:flex;align-items:center;min-height:46px;padding:9px 16px;border:1px solid var(--line,#DCE5E0);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-weight:500;transition:border-color .15s,background .15s}
+.cita-mun a:hover,.cita-op:hover{border-color:#1C5C41;background:#EAF3EE}
+@media (max-width:520px){.cita-mun{grid-template-columns:1fr 1fr}.cita-mun a{font-size:15px;padding:9px 12px;line-height:1.25}}
+.cita-dlg{border:0;padding:0;width:min(580px,100vw);max-width:none;max-height:92dvh;border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 24px 70px rgba(12,44,30,.35);overflow:hidden}
+.cita-dlg[open]{display:flex;flex-direction:column}
+.cita-dlg::backdrop{background:rgba(12,44,30,.6)}
+@media (max-width:640px){.cita-dlg{margin:auto 0 0;width:100vw;border-radius:18px 18px 0 0}}
+.cita-cab{display:flex;justify-content:space-between;gap:16px;padding:20px 24px 14px;border-bottom:1px solid #E1E8E4}
+.cita-cab h2{font-size:24px;margin:0 0 4px}.cita-cab p{margin:0;font-size:15px;color:var(--muted)}
+.cita-x{flex:none;width:44px;height:44px;border-radius:10px;border:1px solid #DCE5E0;background:#fff;font-size:24px;line-height:1;color:var(--ink);cursor:pointer}
+.cita-pasos{display:flex;gap:6px;list-style:none;margin:0;padding:14px 24px 0}
+.cita-pasos li{flex:1;padding:7px 10px;border-radius:8px;background:#F1F5F3;color:var(--muted);font-size:13.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cita-pasos li.hecho{background:#DCEBE3;color:#1C5C41}.cita-pasos li[aria-current]{background:#1C5C41;color:#fff}
+@media (max-width:520px){.cita-pasos li:not([aria-current]){flex:none}.cita-pasos li:not([aria-current]) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.cita-cuerpo{overflow-y:auto;padding:16px 24px 24px}
+.cita-cuerpo .cita-q{font-weight:600;margin:0 0 12px;font-size:17px}
+.cita-sel{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.cita-sel button{min-height:38px;border:1px solid #DCE5E0;border-radius:999px;background:#fff;padding:5px 14px;font:inherit;font-size:14.5px;color:var(--ink);cursor:pointer}
+.cita-sel b{color:#1C5C41;font-weight:600}
+.cita-ops{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.cita-ops.tres{grid-template-columns:repeat(3,1fr)}
+@media (max-width:480px){.cita-ops.modos,.cita-ops.tres{grid-template-columns:1fr}}
+.cita-op{min-height:46px;text-align:left;border:1px solid #DCE5E0;border-radius:10px;background:#fff;padding:10px 14px;font:inherit;font-size:15.5px;font-weight:500;color:var(--ink);cursor:pointer}
+.cita-op small{display:block;font-weight:400;font-size:14.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+.cita-nota{background:#EAF3EE;border-radius:10px;padding:12px 14px;margin:14px 0;font-size:14.5px;line-height:1.5}
+.cita-mes{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;font-weight:600}
+.cita-mes button{width:44px;height:44px;border:1px solid #DCE5E0;border-radius:10px;background:#fff;font-size:20px;color:var(--ink);cursor:pointer}.cita-mes button:disabled{opacity:.3;cursor:default}
+.cita-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cita-cal span{font-size:12.5px;color:var(--muted);padding:4px 0}
+.cita-cal button{min-height:44px;border:0;border-radius:8px;background:#F1F5F3;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
+.cita-cal button:hover:not(:disabled){background:#1C5C41;color:#fff}.cita-cal button:disabled{background:none;color:#A9B5AF;font-weight:400;cursor:default}
+.cita-form{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.cita-form>*{grid-column:1/-1}.cita-form .medio{grid-column:auto}
+@media (max-width:480px){.cita-form .medio{grid-column:1/-1}}
+.cita-form label{display:block;font-size:14.5px;font-weight:500}
+.cita-form input:not([type=checkbox]),.cita-form select,.cita-form textarea{display:block;width:100%;box-sizing:border-box;margin-top:5px;min-height:46px;border:1px solid #C9D6CF;border-radius:10px;background:#fff;padding:10px 12px;font:inherit;font-size:16px;color:var(--ink)}
+.cita-form textarea{min-height:84px;resize:vertical}
+.cita-form .cita-ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;line-height:1.45}.cita-form .cita-ok input{width:20px;height:20px;flex:none;margin:1px 0 0}
+.cita-form .mal{border-color:#B42318!important}.cita-err{color:#B42318;font-size:14px;margin:4px 0 0}
+.cita-dlg :focus-visible{outline:3px solid #99C02A;outline-offset:2px}

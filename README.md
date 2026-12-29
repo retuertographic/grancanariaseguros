@@ -58,3 +58,21 @@ misma estética, distribución y maquetación (mismo `assets/styles.css`, `site.
 - DNS del dominio: registros A a 185.199.108.153, 185.199.109.153, 185.199.110.153 y 185.199.111.153
   (y AAAA 2606:50c0:8000::153 … 8003::153) y CNAME `www` → `retuertographic.github.io`.
 - Probar en local: `jekyll build` (Jekyll 3.10, como GitHub Pages) o `bundle exec jekyll serve` con la gema `github-pages`.
+
+## Citas en persona y a distancia
+
+- La sección `#cita` de la portada (`_includes/cita.html`) lista los 21 municipios de Gran Canaria. Los enlaces con `data-cita`
+  abren una ventana (`assets/cita.js`, `assets/cita.css`) que pide modalidad, municipio y horario (o día y hora si es a distancia)
+  y los datos, y envía la solicitud por WhatsApp al 667 420 381. No guarda nada en la web.
+- El horario de las citas a distancia es el de la oficina (función `horas` de `assets/cita.js`).
+
+## Medición (Tag Manager y Analytics)
+
+- El contenedor de Google Tag Manager se define en `_config.yml` (`gtm`). La web solo carga Tag Manager; Analytics y
+  Google Ads se configuran dentro del contenedor.
+- `assets/medicion.js` (igual en todas las webs) muestra el aviso de cookies, con Consent Mode v2 denegado por defecto, y envía
+  estos eventos a `dataLayer`: `clic_whatsapp`, `clic_telefono`, `clic_correo`, `clic_ecliente` y `formulario_enviado`
+  (y `solicitud_cita` donde hay citas), con los parámetros `web`, `idioma`, `pagina`, `ubicacion` y `pagina_origen`.
+- Página de gracias (`gracias.html`, sin indexar): el envío solo se cuenta al llegar desde un formulario. El CRM debe redirigir
+  a `https://retuertoyasociados.com/formulario-enviado.html`, que avisa a la web donde está el formulario.
+- El pie es propio de esta web: la columna «Últimos artículos del blog» (`_includes/pie-blog.html`) se rellena sola.
