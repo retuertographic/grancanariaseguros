@@ -3,10 +3,9 @@ title: "Seguro de patinete eléctrico en Las Palmas | Retuerto y Asociados"
 description: "El seguro de responsabilidad civil para patinetes ya es obligatorio: qué cubre, cómo se relaciona con el registro de la DGT y qué revisar en Las Palmas."
 date: 2027-05-01
 permalink: /blog/seguro-de-patinete-electrico-en-las-palmas/
-# Foto provisional: falta la definitiva "gcs-patinete" (ver README).
-imagen: "gcs-revision"
-imagen_alt: "Mujer revisando papeles frente a un ordenador portátil en la cocina"
-posicion: "58% 25%"
+imagen: "gcs-patinete"
+imagen_alt: "Hombre sonriente con casco rojo junto a su patinete eléctrico"
+posicion: "50% 25%"
 titulo: "Patinete eléctrico en Las Palmas: seguro, registro y dudas frecuentes"
 ---
 Del Puerto a Triana en un rato, sin buscar aparcamiento. El patinete eléctrico se ha hecho un hueco en Las Palmas de Gran Canaria, con una ciudad baja casi llana y carriles junto al mar. Pero desde 2026 ya no basta con cargarlo y salir.

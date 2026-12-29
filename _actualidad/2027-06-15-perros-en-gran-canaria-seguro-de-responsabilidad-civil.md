@@ -3,10 +3,9 @@ title: "Seguro para perros en Gran Canaria: cuándo lo necesitas | Retuerto y As
 description: "Mordiscos, caídas, atropellos y veterinario: cuándo es obligatorio el seguro de tu perro, qué cubre el hogar y qué revisar si vives en Gran Canaria."
 date: 2027-06-15
 permalink: /blog/perros-en-gran-canaria-seguro-de-responsabilidad-civil/
-# Foto provisional: falta la definitiva "gcs-perro" (ver README).
-imagen: "gcs-senderismo"
-imagen_alt: "Excursionista en lo alto de una montaña rocosa de Gran Canaria"
-posicion: "50% 50%"
+imagen: "gcs-perro"
+imagen_alt: "Perro pequeño con correa paseando junto a su dueña"
+posicion: "30% 50%"
 titulo: "Perros en Gran Canaria: cuándo necesitas un seguro"
 ---
 Paseos al atardecer, una mañana en una playa habilitada o una ruta por la cumbre. Llega el verano, tu perro pasa más tiempo fuera y se cruza con más gente. Un tirón de correa, un susto a un ciclista o una carrera detrás de una pelota bastan para tener un problema.

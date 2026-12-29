@@ -3,10 +3,9 @@ title: "Comprar casa en Gran Canaria: qué seguros necesitas | Retuerto y Asocia
 description: "Qué seguros intervienen al comprar una vivienda en Gran Canaria: hogar, vida ligado a hipoteca, decenal y comunidad, y en qué momento contratar cada uno."
 date: 2027-05-15
 permalink: /blog/comprar-casa-en-gran-canaria-que-seguros-necesitas/
-# Foto provisional: falta la definitiva "gcs-comprar-casa" (ver README).
-imagen: "gcs-hogar"
-imagen_alt: "Mujer sonriente en el sofá de un salón luminoso con el móvil en la mano"
-posicion: "50% 45%"
+imagen: "gcs-comprar-casa"
+imagen_alt: "Una pareja recibe las llaves de su nueva casa"
+posicion: "45% 45%"
 titulo: "Comprar casa en Gran Canaria: los seguros, de las arras a las llaves"
 ---
 Has encontrado el piso en Ciudad Jardín o el dúplex en Vecindario, y entre notaría, tasación y banco alguien te pone delante varios seguros para firmar. Conviene saber cuáles son necesarios, cuáles negociables y cuándo empieza cada uno.

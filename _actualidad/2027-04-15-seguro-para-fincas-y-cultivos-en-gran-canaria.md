@@ -3,10 +3,9 @@ title: "Seguro para fincas y cultivos en Gran Canaria | Retuerto y Asociados"
 description: "Plataneras, tomateros, aguacates, invernaderos, riego y maquinaria: qué cubre el seguro agrario y qué necesita aparte tu finca en Gran Canaria."
 date: 2027-04-15
 permalink: /blog/seguro-para-fincas-y-cultivos-en-gran-canaria/
-# Foto provisional: falta la definitiva "gcs-finca" (ver README).
-imagen: "gcs-coche"
-imagen_alt: "Carretera con curvas por un barranco de Gran Canaria al atardecer"
-posicion: "55% 70%"
+imagen: "gcs-finca"
+imagen_alt: "Finca de plataneras junto a un pueblo de casas blancas"
+posicion: "50% 40%"
 titulo: "Fincas y cultivos en Gran Canaria: qué puedes asegurar"
 ---
 Plataneras en el norte, tomate e invernaderos en el sureste, aguacate y mango en Mogán, papas y frutales en las medianías, café en Agaete. La agricultura de Gran Canaria cabe en pocos kilómetros, pero reúne riesgos muy distintos. Un solo seguro rara vez los cubre todos.

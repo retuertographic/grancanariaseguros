@@ -42,9 +42,8 @@ misma estética, distribución y maquetación (mismo `assets/styles.css`, `site.
   matriz. Todas llevan el prefijo `gcs-` en `assets/img/`: tarjeta 16:10 (`-400`, `-800`) y cabecera 2,4:1
   (`-cab-768`, `-cab-1280`, `-cab-1920`), en WebP.
 
-- Pendientes de foto definitiva (límite temporal de descargas en Magnific); mientras tanto usan otra ya licenciada:
-  `gcs-finca`, `gcs-patinete`, `gcs-comprar-casa`, `gcs-surf` y `gcs-perro` (artículos del 15-04-2027 al 15-06-2027).
-  IDs elegidos en el catálogo: 5209726, 15679127, 26345068, 13956086 y 28990369.
+- IDs del catálogo de las cinco últimas: `gcs-finca` 5209726, `gcs-patinete` 15679127, `gcs-comprar-casa` 26345087,
+  `gcs-surf` 9882664 y `gcs-perro` 1139418.
 - No usar fotos reconocibles de otras islas (p. ej. Los Gigantes) en esta web.
 
 ## Calendario del blog

@@ -3,10 +3,9 @@ title: "Surf y windsurf en Gran Canaria: qué seguro necesitas | Retuerto y Asoc
 description: "De Pozo Izquierdo a La Cícer: qué cubre un seguro si te lesionas, dañas a otro o te roban la tabla, y qué necesitan las escuelas de Gran Canaria."
 date: 2027-06-01
 permalink: /blog/surf-y-windsurf-en-gran-canaria-seguro/
-# Foto provisional: falta la definitiva "gcs-surf" (ver README).
-imagen: "gcs-temporal"
-imagen_alt: "Olas rompiendo al pie de los acantilados de la costa oeste de Gran Canaria"
-posicion: "40% 60%"
+imagen: "gcs-surf"
+imagen_alt: "Surfista con traje de neopreno y tabla caminando por la playa"
+posicion: "50% 45%"
 titulo: "Surf y windsurf en Gran Canaria: ¿estás asegurado en el agua?"
 ---
 Pozo Izquierdo con su viento, La Cícer con sus principiantes, las olas del norte para quien sabe. En verano el agua se llena, y cuanta más gente comparte espacio, más probable es un golpe. La mayoría de quienes entran no saben qué seguro responde.
